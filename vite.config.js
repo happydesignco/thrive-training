@@ -11,6 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       workbox: {
         importScripts: ['push-sw.js'],
+        // Standalone pages under public/ load themselves, not the app shell.
+        navigateFallbackDenylist: [/^\/groundwork/],
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,

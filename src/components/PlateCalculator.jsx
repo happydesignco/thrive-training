@@ -356,7 +356,7 @@ export function PlateCalculatorButton({ onClick }) {
   return (
     <button
       onClick={onClick}
-      className="fixed bottom-4 right-4 z-40 text-xs font-mono px-3 py-2 border rounded-full bg-card-bg transition-colors"
+      className="text-xs font-mono px-3 py-2 border rounded-full bg-card-bg transition-colors"
       style={{
         borderColor: 'var(--color-border)',
         color: 'var(--color-magenta)',
@@ -364,5 +364,20 @@ export function PlateCalculatorButton({ onClick }) {
     >
       Plates
     </button>
+  )
+}
+
+export function GroundworkButton() {
+  return (
+    <a
+      href="/groundwork/"
+      className="text-xs font-mono px-3 py-2 border rounded-full bg-card-bg transition-colors"
+      style={{
+        borderColor: 'var(--color-border)',
+        color: 'var(--color-magenta)',
+      }}
+    >
+      Groundwork
+    </a>
   )
 }

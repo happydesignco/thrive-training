@@ -7,7 +7,7 @@ import Roulette from './Roulette'
 import Mobility from './Mobility'
 import InstallPrompt from './InstallPrompt'
 import ScheduleEditor from './ScheduleEditor'
-import PlateCalculator, { PlateCalculatorButton } from './PlateCalculator'
+import PlateCalculator, { PlateCalculatorButton, GroundworkButton } from './PlateCalculator'
 import AdminDashboard from './AdminDashboard'
 
 const BASE_TABS = [
@@ -141,7 +141,10 @@ export default function Layout() {
       </main>
 
       <InstallPrompt />
-      <PlateCalculatorButton onClick={() => setShowPlateCalc(true)} />
+      <div className="fixed bottom-4 right-4 z-40 flex gap-2">
+        <GroundworkButton />
+        <PlateCalculatorButton onClick={() => setShowPlateCalc(true)} />
+      </div>
       {showPlateCalc && (
         <PlateCalculator weight={null} onClose={() => setShowPlateCalc(false)} />
       )}
