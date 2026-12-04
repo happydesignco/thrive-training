@@ -1,0 +1,1080 @@
+[
+ {
+  "legacy_id": "hyrox-01",
+  "name": "Thanos",
+  "title": "Barbell Lunges + Good Morning | Sled Pull + Burpee Broad Jump | Easy Run",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "PVC Pipe Shoulder Pass-Throughs x 10",
+     "Scapular Push-Ups x 10",
+     "Y-T-W Raises x 10",
+     "Arm Circles x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Barbell Lunges + Good Morning (4 Sets)",
+    "description": [
+     "Barbell Lunges x 16",
+     "Barbell Good Morning x 8",
+     "Rest 90s between sets",
+     "Use challenging weight performed unbroken with good form"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Sled Pull + Burpee Broad Jump (5 Rounds)",
+    "description": [
+     "Sled Pull x 20m @ 75/50kg",
+     "Burpee Broad Jump x 20m"
+    ],
+    "alternatives": [
+     "Sandbag Clean x 10 @ 40/30kg",
+     "DB RDL + DB Bent Over Row x 10 @ 2 × 15/10kg"
+    ]
+   },
+   "D": {
+    "type": "AEROBIC",
+    "title": "Easy Run",
+    "description": [
+     "Run x 10min+ @ 3–4 RPE – Zone 2",
+     "Pick a time/distance that fits your session (10min+)"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-02",
+  "name": "Hulk",
+  "title": "Strict Press + Push Press | Compromised Run",
+  "category": "classic",
+  "format": "compromised_run",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "PVC Pipe Shoulder Pass-Throughs x 10",
+     "Scapular Push-Ups x 10",
+     "Y-T-W Raises x 10",
+     "Arm Circles x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Strict Press + Push Press (4 Sets)",
+    "description": [
+     "Strict Press x 5",
+     "Push Press x 10",
+     "Rest 90s between sets",
+     "Pick a challenging unbroken weight with good form"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Compromised Run",
+    "description": [
+     "Run 800m",
+     "DB Hang Power Clean x 15 @ 2×15/10kg",
+     "Run 800m",
+     "DB Devil Press x 15 @ 2×15/10kg",
+     "Run 800m",
+     "DB Thrusters x 15 @ 2×15/10kg",
+     "Run 800m"
+    ],
+    "alternatives": [
+     "Run > High Knees x 3min or Bike Erg x 2km",
+     "Scale DB load to ensure good form"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-03",
+  "name": "Spider-Man",
+  "title": "Chin-Ups + Push-Ups | Tempo Run",
+  "category": "classic",
+  "format": "emom",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Jog or Row x 3–5 min",
+     "Scapular Pull-Ups x 10",
+     "Scapular Push-Ups x 10",
+     "Cat-Cow Stretch x 5",
+     "Inch Worm to Push-Up x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "EMOM",
+    "title": "EMOM 8 – Chin Ups + Push Ups",
+    "description": [
+     "Min 1: Chin Ups x 8–12 (band if needed)",
+     "Min 2: Push Ups x 10+ (incline if needed)"
+    ]
+   },
+   "C": {
+    "type": "RUN",
+    "title": "Tempo Run",
+    "description": [
+     "Warm Up: Jog x 5min @ 3–4 RPE – Zone 2",
+     "2 Rounds: Run x 10min @ 7–8 RPE – Zone 4",
+     "Walk x 2min",
+     "Cooldown: Jog x 5min @ 3–4 RPE – Zone 2"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-04",
+  "name": "Thor",
+  "title": "Deadlift | Row + Sled Push | Speed Intervals",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Arm Circles x 10 each way",
+     "Torso Twists x 10",
+     "Deadlift with Empty Bar x 10",
+     "Lat Stretch Against Wall x 5 breaths",
+     "Cat-Cow Stretch x 5"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Deadlift (E2MOM x 5)",
+    "description": [
+     "Every 2 minutes on the minute:",
+     "Deadlift x 5 reps",
+     "Build to a heavy set of 5 over the 5 sets"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Row + Sled Push",
+    "description": [
+     "Row Erg x 400m, Sled Push x 10m @ 125/75kg",
+     "Row Erg x 600m, Sled Push x 20m @ 125/75kg",
+     "Row Erg x 800m, Sled Push x 30m @ 125/75kg",
+     "Row Erg x 600m, Sled Push x 20m @ 125/75kg",
+     "Row Erg x 400m, Sled Push x 10m @ 125/75kg"
+    ],
+    "alternatives": [
+     "DB Front Rack Step Up @ 2 × 15/10kg (20” box)",
+     "DB Front Rack Walking Lunges @ 2 × 15/10kg (Every 10m = 6 reps)"
+    ]
+   },
+   "D": {
+    "type": "RUN",
+    "title": "Speed Intervals",
+    "description": [
+     "Warm-Up: Jog x 5min @ 3–4 RPE – Zone 2",
+     "5 Rounds: Run x 200m @ 9–10 RPE, Rest/Walk x 60s",
+     "Cooldown: Jog x 5min @ 3–4 RPE – Zone 2"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-05",
+  "name": "Superman",
+  "title": "Back Squat | Burpee Broad Jump | Mixed Endurance | Easy Run",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Squats x 10",
+     "Lateral Lunges x 10 each side",
+     "Inch Worm to Stretch x 5",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Back Squat (E2MOM x 5)",
+    "description": [
+     "Every 2 minutes on the minute:",
+     "Back Squat x 5 reps",
+     "Build to a heavy set of 5 over 5 sets"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "80m Burpee Broad Jump",
+    "description": [
+     "80m Burpee Broad Jump (ideally 2 × 40m lengths)",
+     "Score = Workout Time"
+    ]
+   },
+   "D": {
+    "type": "FOR TIME",
+    "title": "Mixed Endurance (3 Rounds)",
+    "description": [
+     "Row Erg Cal x 20/15",
+     "Ski Erg Cal x 20/15",
+     "Sandbag Walking Lunges x 40m @ 20/10kg"
+    ],
+    "alternatives": [
+     "Front Rack DB Walking Lunges @ 2 × 10/5kg",
+     "Barbell Walking Lunges @ 20/10kg"
+    ]
+   },
+   "E": {
+    "type": "RUN",
+    "title": "Easy Run",
+    "description": [
+     "Run x 10min+ @ 3–4 RPE – Zone 2",
+     "Choose time/distance to fit your session",
+     "Record distance, pace, heart rate"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-06",
+  "name": "Batman",
+  "title": "Bench Press + SA DB Row | Run + Carry",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Jog or Bike x 3–5 min",
+     "PVC Pipe Shoulder Pass-Throughs x 10",
+     "Scapular Push-Ups x 10",
+     "Single-Arm Band Rows x 10 each side",
+     "Arm Circles x 10 each way",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Bench Press + SA DB Bent Over Row (4 Sets)",
+    "description": [
+     "Barbell Bench Press x 12 / rest 60s",
+     "Single Arm DB Bent Over Row x 12 each side / rest 60s",
+     "Use unbroken challenging weights with good form"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Run + Carry (5 Rounds)",
+    "description": [
+     "Farmers Carry x 50m @ 2 × 24/16kg",
+     "Run 800m"
+    ],
+    "alternatives": [
+     "Run > High Knees x 3min or Bike Erg x 2km"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-07",
+  "name": "Wolverine",
+  "title": "Pull-Ups + DB Z-Press | Speed Endurance Intervals",
+  "category": "classic",
+  "format": "intervals",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Row Erg or Bike x 3–5 min",
+     "Scapular Pull-Ups x 10",
+     "Scapular Push-Ups x 10",
+     "Cat-Cow Stretch x 5",
+     "Arm Circles x 10 each way",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Pull-Up + DB Z-Press (4 Sets)",
+    "description": [
+     "Pull-Up x 8–12 (banded if needed), Rest 60s",
+     "DB Z-Press x 8–12, Rest 90s"
+    ]
+   },
+   "C": {
+    "type": "RUN",
+    "title": "Speed Endurance Intervals",
+    "description": [
+     "Warm-Up: Jog 1km @ 3–4 RPE (Zone 2), rest 1 min",
+     "4 Rounds: Run 1000m @ 8–9 RPE (Zone 4/5), Rest 90s",
+     "Cooldown: Jog 1km @ 3–4 RPE (Zone 2)"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-08",
+  "name": "Wonder Woman",
+  "title": "Step-Up + B-Stance RDL | Sled Push + Pull + Burpees | Fartlek",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Lunges x 10 each leg",
+     "Torso Twists x 10",
+     "Lateral Lunges x 10 each side",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Step-Up + B-Stance RDL (4 Sets)",
+    "description": [
+     "DB Step-Up x 8 each leg",
+     "Rest 60s",
+     "B-Stance Romanian Deadlift x 8 each leg",
+     "Rest 60s"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Sled Push + Pull + Burpees (6 Rounds)",
+    "description": [
+     "Sled Push x 10m @ 100/60kg",
+     "Sled Pull x 10m @ 100/60kg",
+     "Burpee x 10"
+    ],
+    "alternatives": [
+     "DB Front Rack Step-Up x 6 @ 2×15/10kg (20”)",
+     "DB Front Rack Walking Lunges x 6 @ 2×15/10kg",
+     "Sandbag Clean x 5 @ 40/30kg",
+     "DB RDL + DB Bent Over Row x 5 @ 2×15/10kg"
+    ]
+   },
+   "D": {
+    "type": "RUN",
+    "title": "Fartlek Intervals",
+    "description": [
+     "Warm-Up: Jog 5min @ 3–4 RPE",
+     "5 Rounds: Run 30s @ 7–8 RPE (faster than 5k pace), Jog 90s @ 3–4 RPE",
+     "Cooldown: Jog 5min @ 3–4 RPE"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-09",
+  "name": "Deadpool",
+  "title": "Deadlift + Seated Pistol Squats | Mixed Endurance | Easy Run",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Deadlifts x 10 (hinge pattern)",
+     "Torso Twists x 10",
+     "Cat-Cow Stretch x 5",
+     "Lateral Step-Ups x 8 each leg",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Deadlift + Seated Pistol Squats (Every 3 min x 4 rounds)",
+    "description": [
+     "Deadlift x 10 reps @ 7/10 RPE",
+     "Seated Pistol Squats x 10 each leg (to a box)"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Mixed Endurance (5 Rounds)",
+    "description": [
+     "Bike Erg x 1000m",
+     "Sled Push x 30m @ 125/75kg",
+     "Farmer Carry x 100m @ 2×24/16kg"
+    ],
+    "alternatives": [
+     "DB Front Rack Step-Up x 18 @ 2×15/10kg",
+     "DB Walking Lunges x 18 @ 2×15/10kg"
+    ]
+   },
+   "D": {
+    "type": "RUN",
+    "title": "Easy Run – Aerobic Recovery",
+    "description": [
+     "Run x 10+ minutes @ 3–4 RPE (Zone 2)",
+     "Can be done as a second session"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-10",
+  "name": "Dogpool",
+  "title": "Machine Intervals + Sled Push + Farmer Carry",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Deadlifts x 10 (hinge pattern)",
+     "Torso Twists x 10",
+     "Cat-Cow Stretch x 5",
+     "Lateral Step-Ups x 8 each leg",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "FOR TIME",
+    "title": "Machine Intervals (6 rounds)",
+    "description": [
+     "Each round:",
+     "• Machine Effort (cycle)",
+     "• Sled Push x 30m @ 125/75kg",
+     "• Farmer Carry x 100m @ 2×24/16kg",
+     "Rounds 1–6:",
+     "1. Ski Erg x 500m",
+     "2. Row Erg x 500m",
+     "3. Bike Erg x 1000m",
+     "4. Ski Erg x 500m",
+     "5. Row Erg x 500m",
+     "6. Bike Erg x 1000m"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-11",
+  "name": "Black Widow",
+  "title": "Push + Pull Tabata | Run + Burpees",
+  "category": "classic",
+  "format": "tabata",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Inverted Rows x 10",
+     "Incline Push-Ups x 10",
+     "PVC Pipe Shoulder Pass-Throughs x 10",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "TABATA",
+    "title": "Push-Ups + Ring Rows",
+    "description": [
+     "8 Rounds:",
+     "Push-Ups x 20s / Rest 10s",
+     "Ring Rows x 20s / Rest 10s"
+    ],
+    "alternatives": [
+     "Incline Push-Ups",
+     "Inverted Rows"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Run + Burpees",
+    "description": [
+     "Run 200m + Burpees x 5",
+     "Run 400m + Burpees x 10",
+     "Run 600m + Burpees x 15",
+     "Run 800m + Burpees x 20",
+     "Run 1000m + Burpees x 25"
+    ],
+    "alternatives": [
+     "Run → Bike 2.5x distance",
+     "Burpees → 2x Air Squats"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-12",
+  "name": "Iron Man",
+  "title": "Barbell Strict Press + Pull-Ups | Tempo Run",
+  "category": "classic",
+  "format": "intervals",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Row Erg or Bike x 3–5 min",
+     "Scapular Pull-Ups x 10",
+     "Band Pull-Aparts x 15",
+     "Scapular Push-Ups x 10",
+     "Torso Twists x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Barbell Strict Press + Pull-Ups (4 Sets)",
+    "description": [
+     "Strict Press x 6–8 (add weight if 8 reps is easy)",
+     "Rest 60s",
+     "Pull-Up x 6–8 (banded if needed)",
+     "Rest 90s"
+    ]
+   },
+   "C": {
+    "type": "RUN",
+    "title": "Tempo Run – Zone Work",
+    "description": [
+     "Jog 10 min @ 3–4 RPE (Zone 2)",
+     "Run 20 min @ 7–8 RPE (Zone 4)",
+     "Jog 10 min @ 3–4 RPE (Zone 2)"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-13",
+  "name": "Groot",
+  "title": "Walking Lunges | AMRAP Mixed Endurance | Hill Sprints",
+  "category": "classic",
+  "format": "amrap",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Lunges x 10 each leg",
+     "Air Squats x 10",
+     "Lateral Lunges x 10 each side",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Barbell Walking Lunges (4 Sets)",
+    "description": [
+     "20 reps @ 7/10 RPE",
+     "Rest 90s"
+    ]
+   },
+   "C": {
+    "type": "AMRAP15",
+    "title": "Mixed Endurance Circuit",
+    "description": [
+     "Assault Bike x 15/10 cal",
+     "Sled Pull x 30m @ 75/50kg",
+     "Farmer Carry x 100m @ 2×24/16kg"
+    ],
+    "alternatives": [
+     "Sled Pull → Sandbag Clean x 15 @ 40/30kg",
+     "DB RDL + DB Bent Over Row x 15 @ 2×15/10kg"
+    ]
+   },
+   "D": {
+    "type": "RUN",
+    "title": "Hill Sprints (5 Rounds)",
+    "description": [
+     "Warm-up Jog 5 min @ 3–4 RPE",
+     "Hill Sprint x 20s @ 9–10 RPE (5–8% incline)",
+     "Walk/Rest 60s",
+     "Cooldown Jog 5 min"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-14",
+  "name": "Gamora",
+  "title": "DB Lunges + RDL | Ski Erg + Sled Pull | Easy Run",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Lunges x 10 each leg",
+     "Torso Twists x 10",
+     "Good Morning Stretch (empty bar or broomstick) x 10",
+     "Lateral Lunges x 10 each side",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Dumbbell Lunges + RDL (4 Sets)",
+    "description": [
+     "DB Walking Lunges x 12",
+     "DB Romanian Deadlifts x 12",
+     "Rest 90s between sets"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Ski Erg + Sled Pull",
+    "description": [
+     "Ski 200m + Sled Pull 10m @ 75/50kg",
+     "Ski 400m + Sled Pull 20m",
+     "Ski 600m + Sled Pull 30m",
+     "Ski 800m + Sled Pull 40m",
+     "Ski 1000m + Sled Pull 50m"
+    ],
+    "alternatives": [
+     "Sled Pull → Sandbag Clean @ 40/30kg",
+     "or DB RDL + Bent Row @ 2×15/10kg (Half the sled distance = reps)"
+    ]
+   },
+   "D": {
+    "type": "EASY RUN",
+    "title": "Aerobic Run",
+    "description": [
+     "Run for 10+ minutes @ 3–4 RPE (Zone 2)",
+     "Track time, pace, distance, and heart rate"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-15",
+  "name": "Rocket",
+  "title": "Chin-Ups + Bench Dips | Farmer Carry | Run + Wall Balls",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Row Erg or Bike x 3–5 min",
+     "Scapular Pull-Ups x 10",
+     "Band Chest Fly x 10",
+     "Bodyweight Dips x 10",
+     "Torso Twists x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Chin-Ups + Bench Dips (4 Sets)",
+    "description": [
+     "Chin-Ups x 8–12 (band or weighted if needed)",
+     "Bench Dips x 15",
+     "Rest 90s"
+    ],
+    "alternatives": [
+     "Supinated Grip Lat Pulldown x 12"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Farmer Carry",
+    "description": [
+     "200m Kettlebell Farmer Carry @ 2×24/16kg",
+     "(Recommended: 4 × 50m lengths)"
+    ]
+   },
+   "D": {
+    "type": "FOR TIME",
+    "title": "Run + Wall Balls (5 Rounds)",
+    "description": [
+     "Run 400m",
+     "Wall Ball x 15 @ 6/4kg"
+    ],
+    "alternatives": [
+     "Run → High Knees 90s or Bike Erg 1km",
+     "Wall Balls → DB Thrusters @ 2×8/4kg"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-16",
+  "name": "Drax",
+  "title": "Renegade Row + Push Press | Running Intervals",
+  "category": "classic",
+  "format": "intervals",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike or Jog x 3–5 minutes",
+     "Inch Worm to Push-Up x 5",
+     "World's Greatest Stretch x 10 each side",
+     "Bodyweight Air Squats x 10",
+     "Torso Twists x 10",
+     "Dynamic Hamstring Scoops x 10 each leg"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "DB Renegade Row + Push Press (4 Rounds)",
+    "description": [
+     "E2MOM x 4 Rounds:",
+     "DB Renegade Row x 8–12",
+     "DB Push Press x 8–12",
+     "Add weight if both movements are completed in <1 minute"
+    ]
+   },
+   "C": {
+    "type": "SPEED ENDURANCE",
+    "title": "Running Intervals",
+    "description": [
+     "Warm-up: Jog 1km @ 3–4 RPE (Zone 2)",
+     "Main Set – 3 Rounds:",
+     "Run 1600m / 1 mile @ 8–9 RPE (Zone 4/5)",
+     "Rest 90s",
+     "Cooldown: Jog 1km @ 3–4 RPE",
+     "Track pace, consistency, and heart rate"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-17",
+  "name": "Black Panther",
+  "title": "Front Squat + Sled Push + Running Intervals",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike or Row x 3–5 min",
+     "Leg Swings (forward/back + lateral) x 10 each leg",
+     "Bodyweight Squats x 10",
+     "Walking Lunges x 10 each leg",
+     "Torso Twists x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Front Squat E2MOM",
+    "description": [
+     "Every 2 minutes on the minute for 5 sets:",
+     "Front Squat x 5 reps – build to a heavy set of 5 over the 5 rounds"
+    ]
+   },
+   "C": {
+    "type": "FOR TIME",
+    "title": "Sled Push + Sandbag Walking Lunges (4 Rounds)",
+    "description": [
+     "Sled Push x 20m @ 125/75kg",
+     "Sandbag Walking Lunges x 20 @ 20/10kg"
+    ],
+    "alternatives": [
+     "Sled Push > DB Front Rack Step Up x 12 @ 2 x 15/10kg (20” box)",
+     "DB Front Rack Walking Lunges x 12 @ 2 x 15/10kg",
+     "Sandbag Walking Lunges > Front Rack DB Walking Lunges @ 2 x 10/5kg",
+     "Barbell Walking Lunges @ 20/10kg"
+    ]
+   },
+   "D": {
+    "type": "RUN",
+    "title": "Running – Fartlek Intervals",
+    "description": [
+     "Warm-Up: Jog x 5 min @ 3–4 RPE – Zone 2",
+     "4 Rounds:",
+     "Run x 60s @ 7–8 RPE – Faster than 5k pace",
+     "Jog x 90s @ 3–4 RPE",
+     "Cooldown: Jog x 5 min @ 3–4 RPE – Zone 2",
+     "Record paces and HR if possible. Keep rounds consistent."
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-18",
+  "name": "Hawkeye",
+  "title": "Thrusters + Box Jump | EMOM Grinder | Farmer Carry",
+  "category": "classic",
+  "format": "emom",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Deadlifts with Reach x 10",
+     "Walking Lunges x 10 each leg",
+     "Good Morning Stretch (empty bar or broomstick) x 10",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "STRENGTH",
+    "title": "Thrusters + Box Jump (4 Sets)",
+    "description": [
+     "Thrusters x 8 @ 2×15/10kg",
+     "Box Jumps x 8 @ 20\"/24\"",
+     "Rest 90s"
+    ]
+   },
+   "C": {
+    "type": "EMOM10",
+    "title": "Grinder EMOM",
+    "description": [
+     "Min 1: Ski Erg x 15/12 cal",
+     "Min 2: Burpees x 10 + DB RDL x 10 @ 2×15/10kg"
+    ]
+   },
+   "D": {
+    "type": "FOR TIME",
+    "title": "Farmer Carry",
+    "description": [
+     "200m Farmer Carry @ 2×32/24kg",
+     "For time"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-19",
+  "name": "Cyclops",
+  "title": "Row Intervals + Bodyweight Strength",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Row Erg or Bike x 3–5 min",
+     "Scapular Pull-Ups x 10",
+     "Scapular Push-Ups x 10",
+     "Arm Circles x 10",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "INTERVAL",
+    "title": "Row + Strength (5 Rounds)",
+    "description": [
+     "Row 500m",
+     "Push-Ups x 15",
+     "Air Squats x 20",
+     "Sit-Ups x 25"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-20",
+  "name": "Jean Grey",
+  "title": "Run + Wall Balls | Core Finisher",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Row/Bike/Run x 3–5 min",
+     "Dynamic Hamstring Scoops x 10",
+     "Walking Lunges x 10 each leg",
+     "Torso Twists x 10",
+     "Inch Worm to Push-Up x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "FOR TIME",
+    "title": "Run + Wall Balls",
+    "description": [
+     "5 Rounds:",
+     "Run 400m",
+     "Wall Balls x 20 @ 6/4kg"
+    ]
+   },
+   "C": {
+    "type": "CORE",
+    "title": "Core Finisher",
+    "description": [
+     "Plank Hold x 1 min",
+     "Russian Twists x 30",
+     "Leg Raises x 20"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-21",
+  "name": "Star-Lord",
+  "title": "Run Progression (Ladders)",
+  "category": "classic",
+  "format": "intervals",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Squats x 10",
+     "Lateral Lunges x 10 each side",
+     "Arm Circles x 10 each way",
+     "Torso Twists x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "INTERVAL RUN",
+    "title": "Progressive Run",
+    "description": [
+     "Run 200m @ 6 RPE",
+     "Run 400m @ 7 RPE",
+     "Run 600m @ 8 RPE",
+     "Run 800m @ 9 RPE",
+     "Recover Jog x 3 min",
+     "Repeat once"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-22",
+  "name": "Ant-Man",
+  "title": "Partner AMRAP + Carry",
+  "category": "classic",
+  "format": "amrap",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Jog or Bike x 3–5 min",
+     "High Knees x 20",
+     "Butt Kicks x 20",
+     "Skips x 10m",
+     "Dynamic Hamstring Scoops x 10 each leg",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "PARTNER",
+    "title": "20 Minute AMRAP",
+    "description": [
+     "P1: Ski Erg x 250m",
+     "P2: DB Thrusters x 15",
+     "Switch and repeat for 20 min",
+     "Afterward: KB Farmer Carry 200m each"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-23",
+  "name": "Scarlet Witch",
+  "title": "Bike Sprints + Core",
+  "category": "classic",
+  "format": "intervals",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row x 3–5 min",
+     "Bodyweight Deadlifts with Reach x 10",
+     "Walking Lunges x 10 each leg",
+     "Good Morning Stretch (empty bar or broomstick) x 10",
+     "Cat-Cow Stretch x 5",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "SPRINTS",
+    "title": "Bike Intervals",
+    "description": [
+     "10 Rounds:",
+     "Bike Sprint x 20s @ max effort",
+     "Rest x 100s"
+    ]
+   },
+   "C": {
+    "type": "CORE",
+    "title": "Core Stability",
+    "description": [
+     "Hollow Hold x 30s",
+     "Bird Dogs x 10/side",
+     "Side Plank x 30s/side"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-24",
+  "name": "Bane",
+  "title": "Sled Push + Pull Circuit",
+  "category": "classic",
+  "format": "for_time",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Bike/Row/Run x 3–5 min",
+     "Bodyweight Squats x 10",
+     "Lateral Lunges x 10 each side",
+     "Walking Lunges x 10 each leg",
+     "Torso Twists x 10",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "FOR TIME",
+    "title": "Sled Push + Pull (4 Rounds)",
+    "description": [
+     "Sled Push x 20m @ 125/75kg",
+     "Sled Pull x 20m @ 100/60kg",
+     "Rest 1 min between rounds"
+    ]
+   }
+  }
+ },
+ {
+  "legacy_id": "hyrox-25",
+  "name": "Captain America",
+  "title": "Final Benchmark Workout",
+  "category": "classic",
+  "format": "hyrox_sim",
+  "sections": {
+   "A": {
+    "type": "WARM UP",
+    "description": [
+     "Jog x 3–5 min",
+     "High Knees x 20",
+     "Butt Kicks x 20",
+     "Skips x 10m",
+     "Dynamic Hamstring Scoops x 10 each leg",
+     "World's Greatest Stretch x 10 each side"
+    ]
+   },
+   "B": {
+    "type": "BENCHMARK",
+    "title": "Mini HYROX Simulation",
+    "description": [
+     "Run 1000m",
+     "Sled Push 50m @ 152/102kg",
+     "Sled Pull 50m @ 103/78kg",
+     "Burpee Broad Jumps 80m",
+     "Row 1000m",
+     "Farmer Carry 200m",
+     "Sandbag Lunges 100m",
+     "Wall Balls x 100"
+    ]
+   }
+  }
+ }
+]

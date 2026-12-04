@@ -878,7 +878,7 @@ export default function WeekView({ onNavigate }) {
                   />
 
                   <div className="max-h-64 overflow-y-auto">
-                    {['conditioning', 'metcon', 'accessory'].map(cat => {
+                    {['conditioning', 'metcon', 'accessory', 'classic'].map(cat => {
                       const workouts = filterWorkouts({ category: cat, search: searchQuery })
                       if (workouts.length === 0) return null
                       return (
