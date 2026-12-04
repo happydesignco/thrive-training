@@ -14,9 +14,10 @@ const BASE_TABS = [
   { id: 'week', label: 'My Week' },
   { id: '531', label: '5/3/1' },
   { id: 'roulette', label: 'Roulette' },
+  { id: 'library', label: 'Library' },
 ]
-// Library and Mobility are hidden from the tab bar but still reachable at
-// ?tab=library and ?tab=mobility.
+// Mobility is hidden from the tab bar but still reachable at ?tab=mobility.
+// Library came back as a tab 2026-12-03 (Adam).
 
 export default function Layout() {
   const { username, signOut, isAdmin } = useAuth()
